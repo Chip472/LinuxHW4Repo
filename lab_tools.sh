@@ -1,5 +1,4 @@
 #!/bin/bash
-
 show_date() {
     echo "Current date and time: $(date)"
 }
@@ -9,6 +8,10 @@ show_user() {
     echo "Host machine: $HOSTNAME"
 }
 
-
-show_date
-show_user
+main() {
+    echo "---------------------------------------"
+    show_date
+    show_user
+    echo "---------------------------------------"
+}
+main
