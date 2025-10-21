@@ -12,6 +12,7 @@ show_disk() {
     echo
 }
 
+while true; do
     echo "1) Show system uptime"
     echo "2) Show disk usage"
     echo "3) Exit"
@@ -23,4 +24,5 @@ show_disk() {
         3) echo "System report closed."; break ;;
         *) echo "Invalid choice. Try again."; echo ;;
     esac
+done
 
