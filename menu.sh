@@ -7,4 +7,11 @@ echo "3) Show logged-in users"
 echo "4) Exit"
 
 read -p "Enter your choice [1-4]: " choice
-echo "You selected option $choice"
+
+case $choice in
+    1) date ;;
+    2) pwd ;;
+    3) who ;;
+    4) echo "Exiting..."; exit 0 ;;
+    *) echo "Invalid option." ;;
+esac
