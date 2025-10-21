@@ -2,7 +2,7 @@
 
 response=""
 
-until [ "$response" = "YES" ]
+until [ "$response" = "YES" ] || [ "$response" = "Yes" ] || [ "$response" = "yes" ]
 do
     read -p "Type YES to confirm: " response
 done
